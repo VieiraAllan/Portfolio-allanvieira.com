@@ -13,11 +13,14 @@
 
   // Identidade do visitante: fica no navegador dele. É assim que o
   // mascote reconhece quem voltou (complementado pelo contato, se dado).
-  var clientId = localStorage.getItem("mascote_client_id");
+  var clientId = null;
+  try { clientId = localStorage.getItem("mascote_client_id"); } catch (e) {}
   if (!clientId) {
     clientId = (crypto.randomUUID ? crypto.randomUUID()
       : "c-" + Date.now() + "-" + Math.random().toString(36).slice(2));
-    localStorage.setItem("mascote_client_id", clientId);
+    // Se o navegador bloquear o armazenamento, o chat funciona igual,
+    // só não lembra do visitante na próxima visita.
+    try { localStorage.setItem("mascote_client_id", clientId); } catch (e) {}
   }
 
   // Sticker de frente: mesmo desenho da página principal (cabeça
@@ -63,7 +66,9 @@
     '<form class="mascote-rodape">' +
     '<input class="mascote-entrada" type="text" autocomplete="off" ' +
     'placeholder="escreva sua mensagem…" aria-label="Sua mensagem">' +
-    '<button class="mascote-enviar" type="submit">enviar</button></form>';
+    '<button class="mascote-enviar" type="submit">enviar</button></form>' +
+    '<p class="mascote-privacidade">suas mensagens ficam guardadas para o ' +
+    'Állan continuar a conversa com você</p>';
 
   document.body.append(chamada, botao, painel);
   var mensagens = painel.querySelector(".mascote-mensagens");
@@ -81,7 +86,8 @@
   }
 
   function botaoWhatsApp(url) {
-    if (!url) return;
+    // Só aceita link de WhatsApp vindo do servidor, nada além disso.
+    if (!url || url.indexOf("https://wa.me/") !== 0) return;
     var a = document.createElement("a");
     a.className = "mascote-whatsapp";
     a.href = url;
