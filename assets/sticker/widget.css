@@ -1,0 +1,92 @@
+/* Widget do Sticker — identidade állan vieira.
+   Violeta #7047EB · lavanda #C9B8FA · off-white #F5F3FF · ameixa #30233F · verde-lima #DDF78B */
+.mascote-botao {
+  position: fixed; right: 18px; bottom: 18px; z-index: 9999;
+  width: 72px; height: 72px; border: none; cursor: pointer;
+  border-radius: 50%; background: #7047EB;
+  box-shadow: 0 10px 28px rgba(48, 35, 63, .35);
+  display: grid; place-items: center;
+  transition: transform .18s ease;
+}
+.mascote-botao:hover { transform: translateY(-3px) rotate(-2deg); }
+.mascote-botao svg { width: 52px; height: 52px; }
+.mascote-balao-chamada {
+  position: fixed; right: 100px; bottom: 38px; z-index: 9999;
+  background: #fff; color: #30233F; font: 500 14px/1.35 system-ui, sans-serif;
+  padding: 10px 14px; border-radius: 16px 16px 4px 16px;
+  box-shadow: 0 8px 24px rgba(48, 35, 63, .18); max-width: 210px;
+}
+.mascote-painel {
+  position: fixed; right: 18px; bottom: 102px; z-index: 9999;
+  width: min(370px, calc(100vw - 24px)); height: min(540px, calc(100dvh - 130px));
+  background: #F5F3FF; border-radius: 22px; overflow: hidden;
+  box-shadow: 0 22px 55px rgba(48, 35, 63, .35);
+  display: none; flex-direction: column;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.mascote-painel.aberto { display: flex; }
+.mascote-cabecalho {
+  background: #7047EB; color: #F5F3FF; padding: 14px 16px;
+  display: flex; align-items: center; gap: 12px;
+}
+.mascote-cabecalho svg { width: 40px; height: 40px; flex: none; }
+.mascote-cabecalho strong { display: block; font-size: 16px; }
+.mascote-cabecalho small { color: #C9B8FA; font-size: 12.5px; }
+.mascote-fechar {
+  margin-left: auto; background: none; border: none; color: #F5F3FF;
+  font-size: 22px; cursor: pointer; line-height: 1; padding: 4px;
+}
+.mascote-mensagens {
+  flex: 1; overflow-y: auto; padding: 16px; display: flex;
+  flex-direction: column; gap: 10px;
+}
+.mascote-msg {
+  max-width: 84%; padding: 10px 13px; border-radius: 16px;
+  font-size: 14.5px; line-height: 1.45; white-space: pre-wrap; word-break: break-word;
+}
+.mascote-msg.dele { background: #fff; color: #30233F; border-bottom-left-radius: 4px; align-self: flex-start; }
+.mascote-msg.minha { background: #7047EB; color: #fff; border-bottom-right-radius: 4px; align-self: flex-end; }
+.mascote-digitando { display: flex; gap: 5px; padding: 13px 15px; }
+.mascote-digitando span {
+  width: 7px; height: 7px; border-radius: 50%; background: #7047EB;
+  animation: mascote-pulso 1s infinite ease-in-out;
+}
+.mascote-digitando span:nth-child(2) { animation-delay: .15s; }
+.mascote-digitando span:nth-child(3) { animation-delay: .3s; }
+@keyframes mascote-pulso { 0%, 100% { opacity: .25; transform: translateY(0); } 50% { opacity: 1; transform: translateY(-3px); } }
+.mascote-rodape { display: flex; gap: 8px; padding: 12px; background: #fff; border-top: 1px solid #E7E0FB; }
+.mascote-entrada {
+  flex: 1; border: 1.5px solid #C9B8FA; border-radius: 999px;
+  padding: 10px 15px; font-size: 14.5px; outline: none; color: #30233F;
+}
+.mascote-entrada:focus { border-color: #7047EB; }
+.mascote-enviar {
+  border: none; border-radius: 999px; background: #DDF78B; color: #30233F;
+  font-weight: 700; padding: 0 18px; cursor: pointer; font-size: 14.5px;
+}
+.mascote-enviar:disabled { opacity: .5; cursor: wait; }
+@media (max-width: 480px) {
+  .mascote-balao-chamada { display: none; }
+  .mascote-painel { right: 12px; bottom: 96px; }
+}
+
+/* Aceno do Sticker com o chat fechado: balanço leve do braço levantado,
+   com origem no ombro. Quem prefere menos movimento vê a pose parada. */
+.sticker-braco-acenando {
+  transform-origin: 50px 42px;
+  animation: sticker-aceno 1.6s ease-in-out infinite;
+}
+@keyframes sticker-aceno {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(-14deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sticker-braco-acenando { animation: none; }
+}
+/* Botão de passagem para o WhatsApp do Állan (número nunca cru no texto) */
+.mascote-whatsapp {
+  align-self: flex-start; background: #DDF78B; color: #30233F;
+  font-weight: 700; font-size: 14px; text-decoration: none;
+  padding: 10px 16px; border-radius: 999px;
+  box-shadow: 0 6px 18px rgba(48, 35, 63, .18);
+}
