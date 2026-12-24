@@ -39,7 +39,6 @@
       '<path d="M50 42 L30 54"/>' +                           // outro braço
       '<path d="M50 60 L38 84"/>' +                           // perna
       '<path d="M50 60 L62 84"/>' +                           // perna
-      '<path d="M66 8 l4 -6" stroke="#C9B8FA"/>' +            // acento agudo ;)
       "</svg>";
   }
   var mascoteSVG = stickerSVG(true);        // fechado: acenando
@@ -85,9 +84,13 @@
     return div;
   }
 
+  var botaoWhatsAppMostrado = false;
   function botaoWhatsApp(url) {
-    // Só aceita link de WhatsApp vindo do servidor, nada além disso.
+    // Só aceita link de WhatsApp vindo do servidor, nada além disso,
+    // e mostra o botão uma única vez por conversa.
     if (!url || url.indexOf("https://wa.me/") !== 0) return;
+    if (botaoWhatsAppMostrado) return;
+    botaoWhatsAppMostrado = true;
     var a = document.createElement("a");
     a.className = "mascote-whatsapp";
     a.href = url;
