@@ -340,8 +340,21 @@ body.falling-active .end-scene-mascot-static{opacity:0}
 .benefit-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
 .benefit-card h3{margin-bottom:10px;color:var(--violet-dark)}
 .sticker-card{background:linear-gradient(135deg,#fff,var(--lavender-soft));border:1px solid var(--border);border-radius:34px;box-shadow:var(--shadow);padding:48px;text-align:center}
-.sticker-card .contact-mascot{display:flex;justify-content:center;margin-bottom:8px}
 .sticker-card h2{margin:0 auto 16px}
 .sticker-card p{max-width:640px;margin:0 auto}
 .sticker-hook{font-size:1.3rem;font-weight:700;color:var(--plum);margin-top:22px!important}
 .sticker-card .hero-actions{justify-content:center}
+
+/* apresentação do Mr. Bug: figura verde de perfil + texto */
+.sticker-card{display:grid;grid-template-columns:240px 1fr;gap:40px;align-items:center;text-align:left}
+.mr-bug-figure{display:flex;justify-content:center}
+.mr-bug-figure svg{width:min(220px,60vw);height:auto}
+.sticker-card p{margin:0}
+.sticker-card h2{margin:0 0 16px}
+.sticker-card .hero-actions{justify-content:flex-start}
+@media (max-width:760px){
+  .sticker-card{grid-template-columns:1fr;gap:10px;text-align:center;padding:36px 24px}
+  .sticker-card p{margin:0 auto}
+  .sticker-card h2{margin:0 auto 16px}
+  .sticker-card .hero-actions{justify-content:center}
+}

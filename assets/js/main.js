@@ -102,6 +102,15 @@
     update();
   }
 
+  // botão "Vamos conversar com o Mr. Bug" abre o chat do widget
+  document.querySelectorAll("[data-open-mr-bug]").forEach(function (el) {
+    el.addEventListener("click", function () {
+      var painel = document.querySelector(".mascote-painel");
+      var botao = document.querySelector(".mascote-botao");
+      if (botao && !(painel && painel.classList.contains("aberto"))) botao.click();
+    });
+  });
+
   // ano automático no rodapé
   document.querySelectorAll("[data-year]").forEach(function (el) {
     el.textContent = new Date().getFullYear();
