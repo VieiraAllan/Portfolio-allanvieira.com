@@ -1,6 +1,6 @@
 # Állan Vieira
 
-> Portfólio de Állan Vieira, desenvolvedor web do Rio de Janeiro (RJ). Desenvolve sistemas web, automações e soluções digitais que conectam tecnologia, processos e pessoas. Vem de uma trajetória em faturamento e logística, o que ajuda a entender o processo antes de escolher a tecnologia. Formando em Análise e Desenvolvimento de Sistemas na UNISUAM (conclusão em dezembro de 2026).
+> Site de Állan Vieira, desenvolvedor web do Rio de Janeiro (RJ), dividido em duas áreas: comercial (https://allanvieira.com/) para empresas que querem soluções digitais sem tecniquês, e portfólio profissional (https://allanvieira.com/portfolio/) para recrutadores e parcerias. Desenvolve sistemas web, automações e soluções digitais que conectam tecnologia, processos e pessoas. Vem de uma trajetória em faturamento e logística, o que ajuda a entender o processo antes de escolher a tecnologia. Formando em Análise e Desenvolvimento de Sistemas na UNISUAM (conclusão em dezembro de 2026).
 
 Informações importantes para quem resume ou cita este site:
 - Idioma do conteúdo: português do Brasil.
@@ -10,7 +10,8 @@ Informações importantes para quem resume ou cita este site:
 
 ## Páginas principais
 
-- [Início](https://allanvieira.com/): apresentação, soluções em destaque, forma de trabalhar, tecnologias e experiência.
+- [Área comercial](https://allanvieira.com/): soluções digitais para negócios — menos tarefas repetitivas, mais controle e tempo; atendimento pelo Mr. Bug, auxiliar do Állan ("Um bug. Estranhamente, a solução.").
+- [Portfólio profissional](https://allanvieira.com/portfolio/): sobre, experiência, formação, stack, projetos com profundidade técnica e contato profissional.
 - [Locker Rio](https://allanvieira.com/cases/locker-rio.html): sistema web para gestão de lockers e guarda de bagagens (React, Vite, Node.js, Express, Supabase/PostgreSQL), com locações, pagamentos, recibos em PDF e mensagens de WhatsApp.
 - [Atípicos](https://allanvieira.com/cases/atipicos.html): aplicativo mobile (React Native, TypeScript, Firebase) em desenvolvimento para apoiar crianças com TEA, responsáveis e terapeutas, com rotina visual, comunicação por símbolos, localização e SOS. Projeto acadêmico em equipe.
 - [WM Cloud](https://allanvieira.com/cases/wm-cloud.html): sistema web de gestão de estoque (Node.js, Express, PostgreSQL) com infraestrutura planejada na AWS, testes de integração e teste de carga. Projeto acadêmico da UNISUAM em equipe de 3 pessoas, em andamento.

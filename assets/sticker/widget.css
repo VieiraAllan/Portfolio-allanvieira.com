@@ -1,4 +1,4 @@
-/* Widget do Sticker — identidade állan vieira.
+/* Widget do Mr. Bug — identidade állan vieira.
    Violeta #7047EB · lavanda #C9B8FA · off-white #F5F3FF · ameixa #30233F · verde-lima #DDF78B */
 .mascote-botao {
   position: fixed; right: 18px; bottom: 18px; z-index: 9999;
@@ -70,18 +70,18 @@
   .mascote-painel { right: 12px; bottom: 96px; }
 }
 
-/* Aceno do Sticker com o chat fechado: balanço leve do braço levantado,
+/* Aceno do Mr. Bug com o chat fechado: balanço leve do braço levantado,
    com origem no ombro. Quem prefere menos movimento vê a pose parada. */
-.sticker-braco-acenando {
+.mr-bug-braco-acenando {
   transform-origin: 50px 42px;
-  animation: sticker-aceno 1.6s ease-in-out infinite;
+  animation: mr-bug-aceno 1.6s ease-in-out infinite;
 }
-@keyframes sticker-aceno {
+@keyframes mr-bug-aceno {
   0%, 100% { transform: rotate(0deg); }
   50% { transform: rotate(-14deg); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .sticker-braco-acenando { animation: none; }
+  .mr-bug-braco-acenando { animation: none; }
 }
 /* Botão de passagem para o WhatsApp do Állan (número nunca cru no texto) */
 .mascote-whatsapp {

@@ -334,3 +334,14 @@ body.falling-active .end-scene-mascot-static{opacity:0}
   .error-window-url{display:none}
   .end-scene{padding-bottom:64px}
 }
+
+/* ---------- divisão comercial / portfólio (2026-12-30) ---------- */
+.benefit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.benefit-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.benefit-card h3{margin-bottom:10px;color:var(--violet-dark)}
+.sticker-card{background:linear-gradient(135deg,#fff,var(--lavender-soft));border:1px solid var(--border);border-radius:34px;box-shadow:var(--shadow);padding:48px;text-align:center}
+.sticker-card .contact-mascot{display:flex;justify-content:center;margin-bottom:8px}
+.sticker-card h2{margin:0 auto 16px}
+.sticker-card p{max-width:640px;margin:0 auto}
+.sticker-hook{font-size:1.3rem;font-weight:700;color:var(--plum);margin-top:22px!important}
+.sticker-card .hero-actions{justify-content:center}

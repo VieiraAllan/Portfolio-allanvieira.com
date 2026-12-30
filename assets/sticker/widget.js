@@ -1,5 +1,6 @@
 /*
- * Widget do Sticker — o auxiliar do Állan (site állan vieira.).
+ * Widget do Mr. Bug — o auxiliar do Állan (site állan vieira.).
+ * "Um bug. Estranhamente, a solução." (antes: Sticker — nota histórica)
  * Uso na página de teste (e, no futuro, no site):
  *   <link rel="stylesheet" href="widget.css">
  *   <script>window.MASCOTE_CONFIG = { apiBase: "" };</script>
@@ -12,7 +13,7 @@
   var apiBase = config.apiBase || "";
 
   // Identidade do visitante: fica no navegador dele. É assim que o
-  // mascote reconhece quem voltou (complementado pelo contato, se dado).
+  // Mr. Bug reconhece quem voltou (complementado pelo contato, se dado).
   var clientId = null;
   try { clientId = localStorage.getItem("mascote_client_id"); } catch (e) {}
   if (!clientId) {
@@ -23,26 +24,26 @@
     try { localStorage.setItem("mascote_client_id", clientId); } catch (e) {}
   }
 
-  // Sticker de frente: mesmo desenho da página principal (cabeça
+  // Mr. Bug de frente: mesmo desenho da página principal (cabeça
   // vazada, traço redondo, sem rosto nem mãos), bracinho levantado
   // acenando. Traço off-white sobre o botão violeta — a mesma inversão
   // que o site usa no card escuro. Nas animações do site ele segue de
   // perfil; no chat, de frente, olhando para o visitante.
-  function stickerSVG(acenando) {
+  function mrBugSVG(acenando) {
     return '<svg viewBox="0 0 100 100" fill="none" stroke="#F5F3FF" ' +
       'stroke-width="6" stroke-linecap="round" stroke-linejoin="round" ' +
       'aria-hidden="true">' +
       '<circle cx="50" cy="22" r="12"/>' +                    // cabeça vazada
       '<path d="M50 34 L50 60"/>' +                           // tronco
-      '<path class="' + (acenando ? "sticker-braco-acenando" : "") +
+      '<path class="' + (acenando ? "mr-bug-braco-acenando" : "") +
         '" d="M50 42 L72 24"/>' +                             // braço levantado
       '<path d="M50 42 L30 54"/>' +                           // outro braço
       '<path d="M50 60 L38 84"/>' +                           // perna
       '<path d="M50 60 L62 84"/>' +                           // perna
       "</svg>";
   }
-  var mascoteSVG = stickerSVG(true);        // fechado: acenando
-  var mascoteParadoSVG = stickerSVG(false); // aberto: pose parada
+  var mascoteSVG = mrBugSVG(true);        // fechado: acenando
+  var mascoteParadoSVG = mrBugSVG(false); // aberto: pose parada
 
   var chamada = document.createElement("div");
   chamada.className = "mascote-balao-chamada";
@@ -50,15 +51,15 @@
 
   var botao = document.createElement("button");
   botao.className = "mascote-botao";
-  botao.setAttribute("aria-label", "Conversar com o Sticker, o auxiliar do Állan");
+  botao.setAttribute("aria-label", "Conversar com o Mr. Bug, o auxiliar do Állan");
   botao.innerHTML = mascoteSVG;
 
   var painel = document.createElement("section");
   painel.className = "mascote-painel";
-  painel.setAttribute("aria-label", "Chat com o Sticker, o auxiliar do Állan");
+  painel.setAttribute("aria-label", "Chat com o Mr. Bug, o auxiliar do Állan");
   painel.innerHTML =
     '<header class="mascote-cabecalho">' + mascoteParadoSVG +
-    "<div><strong>Sticker - o auxiliar do Állan</strong>" +
+    "<div><strong>Mr. Bug - o auxiliar do Állan</strong>" +
     "<small>tecnologia que entende o negócio</small></div>" +
     '<button class="mascote-fechar" aria-label="Fechar">×</button></header>' +
     '<div class="mascote-mensagens" role="log" aria-live="polite"></div>' +
